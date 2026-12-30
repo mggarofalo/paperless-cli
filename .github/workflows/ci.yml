@@ -37,12 +37,12 @@ jobs:
           go-version-file: go.mod
       - uses: goreleaser/goreleaser-action@v7
         with:
-          version: v2.18.2
+          version: v2.20.7
           args: check
       - name: Build all release archives without publishing
         uses: goreleaser/goreleaser-action@v7
         with:
-          version: v2.18.2
+          version: v2.20.7
           args: release --snapshot --clean --skip=publish
       - name: Verify archives, checksums, and native version
         run: python3 scripts/verify_release.py dist
